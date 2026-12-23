@@ -1,0 +1,61 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# PICO Vibe Lab release state and local publishing assets
+/.vibelab/
+/assets/
+
+# Work-in-progress reference art and temporary SDK extracts
+/art/
+/.tmp_sdk/
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+.vibelab/
+
+# 本地解包的 PICO SDK class / 临时探查、打包目录
+/.tmp-audio/
+/.tmp-inspect/
+/.tmp-inspect-track/
+/.tmp-pack/
+/.tmp-sdk/
+/.assets-ref/
+/.screenshots/
+/.kotlin/
+/com/
+/META-INF/
+
+# 本地交付物（APK / 源码压缩包）
+/交付/
+
+# AI 生成 3D 素材的本地工程目录（成品已在 app/src/main/assets/models）
+/assets-gen/
