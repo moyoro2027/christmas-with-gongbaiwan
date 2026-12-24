@@ -1,0 +1,50 @@
+# PICO Vibe Lab release configuration
+
+app:
+  id: "7722333591354621995"
+  name: "跟宫百万过圣诞"
+  slogan: "雪夜圣诞树旁，喂白虎宫百万吃肉、摸头撸虎、解锁撒娇小把戏"
+  description: "《跟宫百万过圣诞》是一款发生在雪夜圣诞小院里的 VR 互动体验。白虎「宫百万」就站在装饰着彩灯、拐杖糖和礼物盒的圣诞树旁：你可以用手柄射线抓起餐盘里的肉排，亲手喂到它嘴边，看它低头大口吃肉、满足地蹭头；也可以直接伸出手抚摸它的头顶和后背，它会发出呼噜声、主动蹭你的手心，熟悉之后还会握手、打喷嚏、开心打滚、打盹，被连续戳烦时也会压着嗓子低吼一声。
+
+
+    核心玩法：
+
+    1. 投喂：手柄射线瞄准肉排会出现黄色光点与悬停放大，扣下扳机抓起，送到老虎身边即可喂食；老虎一次只专心吃一块，三块肉排随时可用「肉排重置」补回。
+
+    2. 抚摸互动：裸手或手柄都能摸，摸头和摸背会触发不同的呼噜、低鸣与肢体反应；连续触摸时音效自动节流，一遍播完隔几秒再播，不会嘈杂地重复开头。
+
+    3. 把戏与情绪：持续陪伴和抚摸会解锁蹭头、握手、打喷嚏、开心打滚、打盹等不同小把戏，耐心互动才能看全。
+
+    4. 舒适选项：内置老虎位置重置、肉排重置、视线正前方对齐和视野高度调节，站着、坐着都能舒服地玩。
+
+
+    场景采用温暖的低多边形雪夜风格，飘雪、圣诞树、彩灯与礼物环绕，支持手柄与裸手双手追踪操作。"
+  tags:
+    - vibelab_server_vibe_app_tag_casual_puzzle
+  category: "game"
+  icon: "G:/宫百万项目/.vibelab/release-assets/assets/icon.png"
+  landscape: "G:/宫百万项目/.vibelab/release-assets/assets/landscape.jpg"
+  detail_images:
+    - "G:/宫百万项目/.vibelab/release-assets/assets/detail_01.jpg"
+    - "G:/宫百万项目/.vibelab/release-assets/assets/detail_02.jpg"
+    - "G:/宫百万项目/.vibelab/release-assets/assets/detail_03.jpg"
+    - "G:/宫百万项目/.vibelab/release-assets/assets/detail_04.jpg"
+  videos: []
+
+version:
+  name: "1.0.0"
+  notes: "首个版本：圣诞雪夜小院与白虎宫百万；手柄射线抓肉排投喂（悬停高亮、单块锁定消耗、肉排重置）；裸手/手柄抚摸头部与背部，触发呼噜低鸣及蹭头、握手、打喷嚏、打滚、打盹、低吼等反应；抚摸音效节流与循环音区域迟滞；老虎位置重置、视线正前方对齐、视野高度调节；手柄与裸手双操作。"
+  contact_email: ""
+  review_notes: "本次重新提交已修复驳回项：头显应用库启动器图标已更换为与 VibeLab 后台完全一致的白虎圣诞树图标（同一图源生成）。测试要点：1）手柄射线对准餐桌上的肉排，出现黄色端点光点且肉排放大，扣扳机抓取，送到白虎嘴边即可投喂，老虎进食时不会重复消耗其他肉排；2）裸手直接伸向老虎头部/背部抚摸，可听到呼噜/低鸣并看到蹭头、把戏动作，持续抚摸时音效间隔播放属正常设计；3）HUD 面板提供视线正前方对齐、老虎位置重置、肉排重置三个按钮；4）应用为全虚拟圣诞雪夜场景，无需物理边界外的走动空间，坐姿可玩。"
+
+build:
+  repo_url: "https://github.com/moyoro2027/christmas-with-gongbaiwan"
+  repo_visibility: "public"
+  commit_sha: "6dbc2433a42c35648fc9bbe0523b8ee953a2b98f"
+  tech_stack: "android_spatial"
+  ai_tool: "Trae CLI"
+  ai_model: "DeepSeek-V4.1-Flash"
+  features:
+    - hand_tracking
+    - controller_support
+  teammates: []
