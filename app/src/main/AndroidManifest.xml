@@ -3,7 +3,7 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
     <!-- 手部追踪是危险权限，必须在运行时申请，否则 HandTrackingProvider 会一直返回 WITHOUT_PERMISSION -->
-    <uses-permission android:name="com.picovr.permission.HAND_TRACKING" />
+    <uses-permission android:name="com.picovr.permission.HAND_TRACKING"/>
     <uses-feature
         android:name="pico.software.handtracking"
         android:required="false" />
